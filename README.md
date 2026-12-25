@@ -30,7 +30,7 @@ Schneller 3D-Shooter im Retro-Stil (Three.js). `doom.html` im Browser öffnen �
 
 ## Lasse und die Lichterinsel (lasse.html)
 
-3D-Action-Adventure mit Comic-Look (Three.js): offene Insel, drei Lager voller Zwiebelmonster, Endgegner am Leuchtturm. Alle Figuren, Geräusche und die Musik entstehen im Code, es gibt keine Bild- oder Tondateien. `lasse.html` im Browser öffnen (Internet nötig, Three.js kommt vom CDN).
+3D-Action-Adventure mit Comic-Look (Three.js): offene Insel, drei Lager voller Zwiebelmonster, Endgegner am Leuchtturm. Abendlicht mit Sonnenstrahlen, Lichtglühen und Feuerball-Explosionen. Alle Figuren, Geräusche und die Musik entstehen im Code, es gibt keine Bild- oder Tondateien. `lasse.html` im Browser öffnen (Internet nötig, Three.js kommt vom CDN).
 
 | Taste | Aktion |
 |---|---|
