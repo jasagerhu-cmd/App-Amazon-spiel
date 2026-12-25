@@ -27,3 +27,18 @@ Die Vorschau auf claude.ai kann diesen Modus nicht nutzen (die Plattform sperrt 
 ## Grinse-Invasion (doom.html)
 
 Schneller 3D-Shooter im Retro-Stil (Three.js). `doom.html` im Browser öffnen – Desktop (WASD + Maus) und Touch werden unterstützt.
+
+## Lasse und die Lichterinsel (lasse.html)
+
+3D-Action-Adventure mit Comic-Look (Three.js): offene Insel, drei Lager voller Zwiebelmonster, Endgegner am Leuchtturm. Alle Figuren, Geräusche und die Musik entstehen im Code, es gibt keine Bild- oder Tondateien. `lasse.html` im Browser öffnen (Internet nötig, Three.js kommt vom CDN).
+
+| Taste | Aktion |
+|---|---|
+| WASD, Shift | Laufen, rennen |
+| Linke Maustaste | Schwert, dritter Schlag ist ein Wirbel |
+| Rechte Maustaste halten | Bogen spannen, loslassen schießt (im Sprung in Zeitlupe) |
+| Leertaste | Springen, in der Luft halten für den Regenschirm |
+| Q | Ausweichrolle, im richtigen Moment mit Zeitlupe |
+| P, M | Pause, Ton an/aus |
+
+Auf dem Handy: links laufen, rechts umschauen, Knöpfe für den Rest.
