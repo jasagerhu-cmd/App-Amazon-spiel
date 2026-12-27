@@ -37,4 +37,6 @@ Jump-and-Run in 3D mit Seitenansicht (Three.js). Die Heldin ist ein Foto, das im
 - Ereignisfelder: Trampolin, Turbo-Feld, Mondhüpf-Zone mit wenig Schwerkraft, Grimassen-Feld, Checkpoint, Lava, fahrende Plattformen
 - Steuerung: Pfeiltasten oder WASD, Leertaste hüpfen (länger halten = höher), Shift rennen, G Grimasse, P Pause, M Musik. Am Handy Touch-Knöpfe, dort wird automatisch gerannt.
 
+Technik: Three.js r160 mit den Addons EffectComposer, UnrealBloomPass, ShaderPass, RoundedBoxGeometry und BufferGeometryUtils. Die Physik rechnet fest mit 120 Hz und wird zwischen den Schritten interpoliert. Vier Grafikstufen: Das Spiel misst die Bildrate und schaltet bei Bedarf selbst herunter.
+
 Das Foto wird nur im Browser gespeichert (localStorage), nie hochgeladen. Dateien mit `-privat.html` im Namen sind per `.gitignore` ausgeschlossen, dort gehören Versionen mit fest eingebauten Familienfotos hin.
